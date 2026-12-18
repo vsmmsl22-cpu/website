@@ -1,0 +1,8 @@
+{
+  "name": "Remix Vivekananda Shikshamandir",
+  "description": "Premier computer training and coaching center offering government-approved certifications and expert-led practical education for students and professionals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
